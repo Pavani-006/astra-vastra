@@ -16,9 +16,9 @@
 Your project is a **monorepo** with multiple applications:
 
 ### Applications:
-- **`artifacts/astra-vastra`** - Main React Design Showcase Frontend (Vite) - **PORT 5173**
-- **`artifacts/mockup-sandbox`** - Secondary React App (Vite) - **PORT 5174**
-- **`artifacts/api-server`** - Express.js Backend API - **PORT 3000**
+- **`frontend/astra-vastra`** - Main React Design Showcase Frontend (Vite) - **PORT 5173**
+- **`frontend/mockup-sandbox`** - Secondary React App (Vite) - **PORT 5174**
+- **`backend/api-server`** - Express.js Backend API - **PORT 3000**
 
 ### Shared Libraries:
 - **`lib/db`** - Drizzle ORM database layer
@@ -44,7 +44,7 @@ This will start:
 
 #### **Start the Backend API:**
 ```bash
-cd artifacts/api-server
+cd backend/api-server
 pnpm run dev
 ```
 - Runs on port 3000
@@ -53,7 +53,7 @@ pnpm run dev
 
 #### **Start the Main Frontend (astra-vastra):**
 ```bash
-cd artifacts/astra-vastra
+cd frontend/astra-vastra
 # Set environment variables first (see below)
 pnpm run dev
 ```
@@ -63,7 +63,7 @@ pnpm run dev
 
 #### **Start the Sandbox Frontend (mockup-sandbox):**
 ```bash
-cd artifacts/mockup-sandbox
+cd frontend/mockup-sandbox
 pnpm run dev
 ```
 - Runs on port 5174
@@ -77,9 +77,9 @@ pnpm run build
 ```
 
 This creates:
-- `artifacts/astra-vastra/dist/` - Production build
-- `artifacts/mockup-sandbox/dist/` - Production build
-- `artifacts/api-server/dist/` - Minified server bundle
+- `frontend/astra-vastra/dist/` - Production build
+- `frontend/mockup-sandbox/dist/` - Production build
+- `backend/api-server/dist/` - Minified server bundle
 
 ---
 
@@ -138,7 +138,7 @@ pnpm -r run dev       # Run dev command in all packages
 
 **astra-vastra:**
 ```bash
-cd artifacts/astra-vastra
+cd frontend/astra-vastra
 pnpm run dev          # Start dev server
 pnpm run build        # Production build
 pnpm run typecheck    # TypeScript check
@@ -147,7 +147,7 @@ pnpm run serve        # Preview production build
 
 **api-server:**
 ```bash
-cd artifacts/api-server
+cd backend/api-server
 pnpm run dev          # Development mode with auto-rebuild
 pnpm run build        # Create production bundle
 pnpm run start        # Run compiled server

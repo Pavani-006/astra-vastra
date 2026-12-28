@@ -11,7 +11,7 @@ A dark-themed, minimal React + Vite portfolio website for the fashion designer b
 
 ## Tech
 - pnpm monorepo
-- React + Vite at `artifacts/astra-vastra/` (preview path `/`)
+- React + Vite at `frontend/astra-vastra/` (preview path `/`) 
 - Wouter routing, Tailwind, shadcn-style UI primitives
 - No backend — purely presentation
 

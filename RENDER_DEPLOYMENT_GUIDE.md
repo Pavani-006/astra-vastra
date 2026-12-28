@@ -5,7 +5,7 @@
 Before starting, ensure you have:
 - ✅ GitHub account with your repository pushed
 - ✅ Render account (create at https://render.com)
-- ✅ Backend code ready in `artifacts/api-server/`
+- ✅ Backend code ready in `backend/api-server/`
 - ✅ All dependencies in `package.json` configured
 
 ---
@@ -25,7 +25,7 @@ dist/
 
 ### 1.2 Verify `package.json` has correct scripts
 
-Check `artifacts/api-server/package.json`:
+Check `backend/api-server/package.json`:
 ```json
 {
   "scripts": {
@@ -39,7 +39,7 @@ Check `artifacts/api-server/package.json`:
 
 ### 1.3 Create a `.nvmrc` file (optional but recommended)
 
-In `artifacts/api-server/.nvmrc`, specify your Node version:
+In `backend/api-server/.nvmrc`, specify your Node version:
 ```
 22.17.0
 ```
@@ -115,7 +115,7 @@ Fill in the following details:
 ### 4.4 Root Directory (Important!)
 
 Since your backend is in a subdirectory, set:
-- **Root Directory**: `artifacts/api-server`
+- **Root Directory**: `backend/api-server`
 
 ---
 
@@ -191,7 +191,7 @@ Once backend is deployed, update your frontend to use the new API URL.
 
 Update the API client configuration:
 
-**File:** `artifacts/astra-vastra/src/lib/api-client.ts` (or equivalent)
+**File:** `frontend/astra-vastra/src/lib/api-client.ts` (or equivalent)
 
 ```typescript
 const API_BASE_URL = process.env.VITE_API_URL || 'https://design-showcase-api.onrender.com';
@@ -276,7 +276,7 @@ const port = process.env.PORT || 3000;
 - ✅ Code pushed to GitHub
 - ✅ Render account created
 - ✅ Web Service created
-- ✅ Root Directory set to `artifacts/api-server`
+- ✅ Root Directory set to `backend/api-server`
 - ✅ Build command: `pnpm install && pnpm run build`
 - ✅ Start command: `node --enable-source-maps ./dist/index.mjs`
 - ✅ Environment variables added

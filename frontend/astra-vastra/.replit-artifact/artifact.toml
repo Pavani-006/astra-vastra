@@ -2,7 +2,7 @@ kind = "web"
 previewPath = "/"
 title = "Astra Vastra"
 version = "1.0.0"
-id = "artifacts/astra-vastra"
+id = "frontend/astra-vastra"
 router = "path"
 
 [[integratedSkills]]
@@ -19,7 +19,7 @@ run = "pnpm --filter @workspace/astra-vastra run dev"
 
 [services.production]
 build = [ "pnpm", "--filter", "@workspace/astra-vastra", "run", "build" ]
-publicDir = "artifacts/astra-vastra/dist/public"
+publicDir = "frontend/astra-vastra/dist/public"
 serve = "static"
 
 [[services.production.rewrites]]
